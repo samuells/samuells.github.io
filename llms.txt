@@ -1,0 +1,26 @@
+# Samuel Snopko
+
+> Samuel Snopko is Chief Product & Technology Officer (CPTO) and founding partner at Reecorder, based between Vienna and Bratislava. He was previously Head of Product and a founding employee of Storyblok, and advises the AI startups Clayhog and Nonverbia. His focus is adoption: getting AI used, by customers and by the team building for them.
+
+Job title: Chief Product & Technology Officer (CPTO) at Reecorder (https://reecorder.com/). "Adoption Engineer" is the tagline of this site, not a job title.
+Languages: Slovak, English, German, Czech. Profiles: https://linkedin.com/in/samuelsnopko, https://github.com/samuells.
+
+## Pages
+
+- [Home](https://samuelsnopko.com/): Who Samuel Snopko is, what he is working on now, and pointers to the manifesto and writing.
+- [Work](https://samuelsnopko.com/work/): Selected work: his current role as CPTO and founding partner at Reecorder, his two Storyblok roles (founding employee #1 through Head of Product, 2020–26, and Head of Solutions & Developer Experience, 2020–23), three Storyblok projects (a hybrid PLG/SLG pricing overhaul, Scrum to Shape Up across an engineering team of about 100 people, and AI pricing in production), and his advisory work for Clayhog and Nonverbia.
+- [About](https://samuelsnopko.com/about/): Career story: started coding in Pascal at 12, founding employee at Storyblok in 2020, Head of Product until August 2026, now CPTO and founding partner at Reecorder.
+- [Manifesto](https://samuelsnopko.com/manifesto/): Four operating principles and the argument that adoption is the bottleneck for AI products.
+- [Writing & talks](https://samuelsnopko.com/writing-talks/): Essays and 130+ talks, including Next.js Conf, VueConf Toronto, JSWorld Amsterdam and Learn with Jason.
+- [Contact](https://samuelsnopko.com/contact/): Contact form, plus LinkedIn and GitHub.
+
+## Essays
+
+- [Decision Driven Development: building got cheap, deciding didn't](https://samuelsnopko.com/writing/decision-driven-development/): We merged more than 600 pull requests in 13 days with about six people. We can't check every line of code anymore, so what we do all day is decide. (published 26 November 2026)
+- [Adoption is the work: in AI, capability is the easy part](https://samuelsnopko.com/writing/adoption-is-the-work/): My neighbors have all heard about AI, but the basic adoption is not there yet. In every chapter at Storyblok, adoption was the hard part too. (published 30 November 2026)
+- [How do you Shape-Up your product team's appetite?](https://alphalist.com/blog/how-do-you-shape-up-your-product-team-s-appetite): How a product team sets its appetite: how much it is willing to spend on a problem. Written for alphalist after Storyblok moved from Scrum to Shape Up. The verdict: Shape Up, like Scrum, is not for everyone.
+
+## Feeds
+
+- [RSS feed](https://samuelsnopko.com/rss.xml): Essays published on this site.
+- [Sitemap](https://samuelsnopko.com/sitemap-index.xml): Every indexable page.
