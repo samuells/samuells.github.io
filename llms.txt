@@ -17,6 +17,8 @@ Languages: Slovak, English, German, Czech. Profiles: https://linkedin.com/in/sam
 ## Essays
 
 - [Decision Driven Development: building got cheap, deciding didn't](https://samuelsnopko.com/writing/decision-driven-development/): We merged more than 600 pull requests in 13 days with about six people. We can't check every line of code anymore, so what we do all day is decide. (published 26 November 2026)
+- [Fast fashion software: throw away the app, keep the context](https://samuelsnopko.com/writing/fast-fashion-software/): I built one app with Claude, used it for an afternoon to sort our roadmap and threw it away. A few weeks later I used the context again. (published 22 December 2026)
+- [Every AI-CPO is secretly an AI-CPTO](https://samuelsnopko.com/writing/ai-cpo-is-cpto/): In a team of about six people, I ran a swarm of agents on our loading times. Why performance itself is a feature, and which technology I leave to the experts. (published 20 December 2026)
 - [Adoption is the work: in AI, capability is the easy part](https://samuelsnopko.com/writing/adoption-is-the-work/): My neighbors have all heard about AI, but the basic adoption is not there yet. In every chapter at Storyblok, adoption was the hard part too. (published 30 November 2026)
 - [How do you Shape-Up your product team's appetite?](https://alphalist.com/blog/how-do-you-shape-up-your-product-team-s-appetite): How a product team sets its appetite: how much it is willing to spend on a problem. Written for alphalist after Storyblok moved from Scrum to Shape Up. The verdict: Shape Up, like Scrum, is not for everyone.
 
